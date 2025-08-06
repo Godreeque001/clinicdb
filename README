@@ -1,0 +1,46 @@
+# 🏥 Clinic Booking System 
+
+## 📋 Description
+
+The **Clinic Booking System** is a fully functional relational database designed to manage patient bookings, doctor schedules, treatments, medications, and departmental operations within a clinic or hospital. It is built entirely using **MySQL** and follows best practices in database design including proper normalization, data integrity, and relational modeling.
+
+The system supports:
+
+- Patient and doctor registration
+- Booking and managing appointments
+- Recording treatments and assigning medications
+- Departmental assignment and user role management (Admin, Doctor, Receptionist)
+
+---
+
+## 🚀 How to Set Up and Run the Project
+
+### 1. 🧰 Requirements
+
+To run this database, you need:
+
+- MySQL Server (e.g., XAMPP, WAMP, MAMP, or standalone MySQL)
+- MySQL client (e.g., phpMyAdmin, MySQL Workbench, or terminal)
+
+---
+
+### 2. 📦 Importing the Database
+
+#### Option 1: Using phpMyAdmin
+
+1. Open [http://localhost/phpmyadmin](http://localhost/phpmyadmin)
+2. Click on **"New"** and create a new database (e.g., `clinic_db`)
+3. Click on the database name you created
+4. Go to the **Import** tab
+5. Click **Choose File** and select the SQL file (`clinic_booking_system.sql`)
+6. Click **Go**
+
+Your database will be imported and ready to use.
+
+#### Option 2: Using MySQL Workbench or Terminal
+
+```bash
+mysql -u root -p
+CREATE DATABASE clinic_db;
+USE clinic_db;
+SOURCE path/to/clinic_booking_system.sql;
